@@ -112,6 +112,20 @@
   .info dt { color: var(--muted); }
   .info dd { color: var(--ink); }
 
+  /* 16:9 비율을 유지하는 반응형 컨테이너 */
+    .video-container {
+      position: relative;
+      width: 90%;
+      max-width: 800px;
+      aspect-ratio: 16 / 9;
+    }
+    .video-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      border-radius: 12px;
+    }
+
   footer { padding: 32px 0 56px; font-size: 12px; color: var(--muted); text-align: center; }
 
   @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
@@ -167,6 +181,19 @@
         <dt>장소</dt><dd>MJ컨벤션</dd>
       </dl>
     </section>
+
+    <section class="info">
+      <div class="video-container">
+        <!-- 아래 src의 '영상ID' 부분을 원하는 유튜브 영상의 고유 ID로 변경하세요 -->
+        <iframe 
+          src="https://www.youtube.com/embed/7S9-CVL5FmI?si=L35Rhx4RpQ3_IQSU" 
+          title="2026.11.14 호두의 마법같은 하루" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+    
 
     <footer>함께해 주신 모든 분들께 감사드립니다.</footer>
   </main>
